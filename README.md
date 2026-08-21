@@ -56,18 +56,35 @@ Så længe et billede ikke findes, tegner siden automatisk en pastelfarvet
 placeholder med et poteaftryk – layoutet hopper ikke, fordi hvert billede har et
 fast format. `tone` (0–4) låser placeholderens farve og kan udelades.
 
-**Anbefalede formater:**
+**Sådan står det nu:**
 
-| Nøgle | Bruges til | Format |
-|---|---|---|
-| `hero` | forsidens hovedbillede | 4:3, ca. 1200×900 |
-| `salon`, `haven` | salonen og haven | 4:3 |
-| `omhero` | om-siden, bredt billede | 16:9, ca. 1600×900 |
-| `portraet` | portræt af hundefrisøren | 3:4 |
-| `galleri1`–`galleri4` | før/efter-galleri | 1:1 |
-| `p_*` | produktbilleder | 1:1, ca. 800×800 |
+| Nøgle | Bruges til | Billede | Format |
+|---|---|---|---|
+| `hero` | forsidens hovedbillede | `hero.jpg` ✅ | 4:3 |
+| `omhero` | om-sidens banner | `hero.jpg` ✅ (samme foto, anden beskæring) | 16:9 |
+| `galleri1` | galleri: efter klippet | `galleri-1.jpg` ✅ | 1:1 |
+| `galleri2` | galleri: bad og skylning | `galleri-2.jpg` ✅ | 1:1 |
+| `galleri3` | galleri: hvalp | `galleri-3.jpg` ✅ | 1:1 |
+| `galleri4` | galleri: i haven | `haven.jpg` ✅ (samme foto som herunder) | 1:1 |
+| `haven` | om-siden, "Find os" | `haven.jpg` ✅ | 4:3 |
+| `salon` | forsiden, om-teaser | **mangler** – et billede af selve rummet | 4:3 |
+| `portraet` | om-siden, portræt | **mangler** – et billede af hundefrisøren | 3:4 |
+| `p_*` | produktbilleder (9 stk.) | **mangler** | 1:1, ca. 800×800 |
 
-Gem billeder som JPG eller WebP, gerne under 300 kB pr. styk.
+Gem nye billeder som JPG eller WebP, gerne under 300 kB pr. styk.
+
+### Beskæring
+
+Billederne er portrætformat, men vises i brede rammer. Derfor kan hver
+billednøgle få en `pos` (CSS `object-position`), der bestemmer hvilken del af
+billedet der bliver stående, når rammen beskærer:
+
+```js
+haven: { src: 'assets/haven.jpg', label: 'Haven', pos: 'center 72%' },
+```
+
+`center 0%` holder toppen af billedet, `center 100%` holder bunden. Rykker et
+motiv ud af billedet, er det den værdi, du skal skrue på.
 
 ## Sådan retter du tekst, pris og varer
 

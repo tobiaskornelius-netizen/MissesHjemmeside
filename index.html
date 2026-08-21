@@ -672,10 +672,10 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
       <h2>Nogle af hundene her fra kvarteret</h2>
     </div>
     <div class="gallery">
-      <div class="media ar-1-1 reveal"><img data-img="galleri1" alt="Nyklippet shih tzu" loading="lazy" width="500" height="500"></div>
-      <div class="media ar-1-1 reveal"><img data-img="galleri2" alt="Lille hund under børstning" loading="lazy" width="500" height="500"></div>
-      <div class="media ar-1-1 reveal"><img data-img="galleri3" alt="Hvalp klar til klip" loading="lazy" width="500" height="500"></div>
-      <div class="media ar-1-1 reveal"><img data-img="galleri4" alt="Glad hund efter bad" loading="lazy" width="500" height="500"></div>
+      <div class="media ar-1-1 reveal"><img data-img="galleri1" alt="Glad hund lige efter klippet" loading="lazy" width="500" height="500"></div>
+      <div class="media ar-1-1 reveal"><img data-img="galleri2" alt="Lille hund bliver skyllet i salonens brusekabine" loading="lazy" width="500" height="500"></div>
+      <div class="media ar-1-1 reveal"><img data-img="galleri3" alt="Hvid hvalp med lang pels" loading="lazy" width="500" height="500"></div>
+      <div class="media ar-1-1 reveal"><img data-img="galleri4" alt="Hund slapper af i haven efter klippet" loading="lazy" width="500" height="500"></div>
     </div>
   </div>
 
@@ -746,7 +746,7 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
       <h1>Hundeklip i hjemlige rammer på Christianshavn</h1>
       <p class="lead">Christianshavns Hundeklip er en lille hjemmesalon for små hunde. Én hund ad gangen, fast pris og god tid – et personligt alternativ til de store saloner.</p>
     </div>
-    <div class="media ar-16-9 reveal"><img data-img="omhero" alt="Christianshavns Hundeklip" loading="lazy" width="1200" height="675"></div>
+    <div class="media ar-16-9 reveal"><img data-img="omhero" alt="Nyklippet hund på bordet i hjemmesalonen" loading="lazy" width="1200" height="675"></div>
   </div>
 
   <div class="section wrap" style="padding-top:0">
@@ -914,15 +914,15 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
      "tone" (0–4) låser placeholderens farve og kan udelades.
      ------------------------------------------------------------ */
   const IMAGES = {
-    hero:      { src: 'assets/hero.jpg',          label: 'Nyklippet lille hund', tone: 0 },
+    hero:      { src: 'assets/hero.jpg',          label: 'Nyklippet lille hund', tone: 0, pos: 'center 45%' },
     salon:     { src: 'assets/salon.jpg',         label: 'Hjemmesalonen' },
-    haven:     { src: 'assets/haven.jpg',         label: 'Haven' },
-    omhero:    { src: 'assets/om-hero.jpg',       label: 'Christianshavns Hundeklip', tone: 0 },
+    haven:     { src: 'assets/haven.jpg',         label: 'Haven', pos: 'center 72%' },
+    omhero:    { src: 'assets/hero.jpg',          label: 'I salonen', tone: 0, pos: 'center 42%' },
     portraet:  { src: 'assets/hundefrisoer.jpg',  label: 'Hundefrisøren' },
-    galleri1:  { src: 'assets/galleri-1.jpg',     label: 'Shih tzu' },
-    galleri2:  { src: 'assets/galleri-2.jpg',     label: 'Børstning' },
-    galleri3:  { src: 'assets/galleri-3.jpg',     label: 'Hvalp' },
-    galleri4:  { src: 'assets/galleri-4.jpg',     label: 'Efter bad' },
+    galleri1:  { src: 'assets/galleri-1.jpg',     label: 'Efter klippet', pos: 'center 45%' },
+    galleri2:  { src: 'assets/galleri-2.jpg',     label: 'Bad og skylning', pos: 'center 38%' },
+    galleri3:  { src: 'assets/galleri-3.jpg',     label: 'Hvalp', pos: 'center 8%' },
+    galleri4:  { src: 'assets/haven.jpg',         label: 'I haven', pos: 'center 100%' },
     p_shampoo: { src: 'assets/p-shampoo.jpg',     label: 'Shampoo' },
     p_balsam:  { src: 'assets/p-balsam.jpg',      label: 'Balsam' },
     p_boerste: { src: 'assets/p-boerste.jpg',     label: 'Pelsbørste' },
@@ -1051,6 +1051,7 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
       const key = img.dataset.img;
       const meta = IMAGES[key] || { src: '', label: key };
       const fallback = placeholder(meta.label, meta.tone !== undefined ? meta.tone : hash(key));
+      if (meta.pos) img.style.objectPosition = meta.pos;
       img.dataset.ready = '1';
       img.addEventListener('error', function handle() {
         img.removeEventListener('error', handle);
