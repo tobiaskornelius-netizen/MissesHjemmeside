@@ -1,0 +1,14 @@
+{
+  "name": "Misses Hundesalon",
+  "short_name": "Misses",
+  "description": "Hundefrisør i Aarhus – book tid og shop pelspleje.",
+  "lang": "da",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFF9F7",
+  "theme_color": "#FFF9F7",
+  "icons": [
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

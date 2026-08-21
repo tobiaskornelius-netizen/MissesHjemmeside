@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 100" width="340" height="100" role="img" aria-label="Misses Hundesalon">
+  <g fill="#C25A6B" transform="translate(10 12) scale(0.76)">
+    <path d="M50 86.5c-13.4-9.7-20.3-17.2-20.3-24.4 0-6.1 4.7-10 9.7-10 4.2 0 8 2.3 10.6 6.6 2.6-4.3 6.4-6.6 10.6-6.6 5 0 9.7 3.9 9.7 10 0 7.2-6.9 14.7-20.3 24.4z"/>
+    <ellipse cx="24.5" cy="40" rx="7.9" ry="10" transform="rotate(-24 24.5 40)"/>
+    <ellipse cx="40" cy="30" rx="7.9" ry="10.8" transform="rotate(-8 40 30)"/>
+    <ellipse cx="60" cy="30" rx="7.9" ry="10.8" transform="rotate(8 60 30)"/>
+    <ellipse cx="75.5" cy="40" rx="7.9" ry="10" transform="rotate(24 75.5 40)"/>
+  </g>
+  <text x="100" y="53" font-family="Fraunces, Georgia, serif" font-size="34" font-weight="600" fill="#332428">Misses</text>
+  <text x="101" y="73" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="5" fill="#8B7377">HUNDESALON</text>
+</svg>
