@@ -1,7 +1,7 @@
 {
-  "name": "Misses Hundesalon",
-  "short_name": "Misses",
-  "description": "Hundefrisør i Aarhus – book tid og shop pelspleje.",
+  "name": "Christianshavns Hundeklip",
+  "short_name": "Hundeklip",
+  "description": "Hundeklip til små hunde på Christianshavn. Fast pris 700 kr. – book tid online.",
   "lang": "da",
   "start_url": "./index.html",
   "display": "standalone",

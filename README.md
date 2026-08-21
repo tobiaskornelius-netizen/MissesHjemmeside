@@ -1,8 +1,8 @@
-# Misses Hundesalon – website & webshop (POC)
+# Christianshavns Hundeklip – website & webshop (POC)
 
-Et komplet, hurtigt website til en hundesalon: forside, om-side, webshop med kurv
-og kasse samt et bookingsystem i fire trin. Hele sitet er **én HTML-fil**, så det
-kan åbnes direkte på en iPhone – også uden server.
+Website til en hjemmesalon for små hunde på Christianshavn: forside, om-side,
+webshop med kurv og kasse samt et bookingsystem i tre trin. Hele sitet er
+**én HTML-fil**, så det kan åbnes direkte på en iPhone – også uden server.
 
 ```
 index.html          ← hele sitet (HTML + CSS + JS + ikoner)
@@ -19,17 +19,33 @@ assets/
 * **På computer:** dobbeltklik på `index.html`.
 * **På iPhone:** send `index.html` + mappen `assets` til telefonen (AirDrop, iCloud
   Drive eller mail) og åbn filen i Safari. Tryk på Del → *Føj til hjemmeskærm*
-  for at få salonens ikon som app.
-* **På et rigtigt domæne:** upload alle filer som de er. Der skal ikke bygges
+  for at få ikonet som app.
+* **På et rigtigt domæne:** upload alle filer, som de er. Der skal ikke bygges
   eller installeres noget.
+
+## Placeholdere du skal rette
+
+Følgende er gættet og skal rettes, før siden går i luften. Alt ligger samlet i
+`const SALON = { … }` øverst i `<script>`-blokken plus i footeren:
+
+| Placeholder | Ret til |
+|---|---|
+| `12 34 56 78` / `+4512345678` | dit rigtige telefonnummer (også i footer og CTA-knapper) |
+| `hej@kbhhundeklip.dk` | din rigtige mailadresse |
+| `CVR 12345678` | dit CVR-nummer (i footeren) |
+| Navnet i teksten på om-siden | dit eget navn og din egen historie |
+| Anmeldelserne i `REVIEWS` | rigtige kundeudtalelser |
+
+Adressen står med vilje kun som "Christianshavn, 1400 København K", fordi det er
+en hjemmesalon. Den præcise adresse loves sendt med bookingbekræftelsen.
 
 ## Sådan skifter du billederne ud
 
 Alle billeder styres ét sted. Åbn `index.html`, find blokken `const IMAGES = {`
-(ca. linje 900) og skriv filnavnet på dit eget billede:
+og skriv filnavnet på dit eget billede:
 
 ```js
-hero: { src: 'assets/hero.jpg', label: 'Nyklippet hund', tone: 0 },
+hero: { src: 'assets/hero.jpg', label: 'Nyklippet lille hund', tone: 0 },
 ```
 
 1. Læg dit billede i mappen `assets/`.
@@ -38,46 +54,47 @@ hero: { src: 'assets/hero.jpg', label: 'Nyklippet hund', tone: 0 },
 
 Så længe et billede ikke findes, tegner siden automatisk en pastelfarvet
 placeholder med et poteaftryk – layoutet hopper ikke, fordi hvert billede har et
-fast format. `tone` (0–4) vælger placeholderens farve og kan udelades.
+fast format. `tone` (0–4) låser placeholderens farve og kan udelades.
 
-**Anbefalede formater** (så billederne ikke beskæres skævt):
+**Anbefalede formater:**
 
 | Nøgle | Bruges til | Format |
 |---|---|---|
 | `hero` | forsidens hovedbillede | 4:3, ca. 1200×900 |
-| `salon`, `salon2` | salonen indefra | 4:3 |
+| `salon`, `haven` | salonen og haven | 4:3 |
 | `omhero` | om-siden, bredt billede | 16:9, ca. 1600×900 |
-| `portraet` | portræt af indehaveren | 3:4 |
+| `portraet` | portræt af hundefrisøren | 3:4 |
 | `galleri1`–`galleri4` | før/efter-galleri | 1:1 |
-| `team1`–`team3` | medarbejdere | 3:4 |
 | `p_*` | produktbilleder | 1:1, ca. 800×800 |
 
-Gem billeder som JPG (foto) eller WebP, gerne under 300 kB pr. styk.
+Gem billeder som JPG eller WebP, gerne under 300 kB pr. styk.
 
-## Sådan retter du tekst, priser og varer
-
-Alt indhold ligger som almindelige lister øverst i `<script>`-blokken:
+## Sådan retter du tekst, pris og varer
 
 | Konstant | Indhold |
 |---|---|
-| `SALON` | navn, telefon, mail og adresse |
-| `SERVICES` | behandlinger, varighed og pris pr. hundestørrelse |
-| `SIZES` | hundestørrelser (lille/mellem/stor) |
+| `SALON` | navn, telefon, mail og område |
+| `PAKKE` | ydelsens navn, pris (700 kr.), varighed og de fem punkter i pakken |
+| `FORLOEB` | de fire trin i "Fra aflevering til afhentning" |
+| `VAEGT`, `PELS` | valgmulighederne i bookingens hunde-trin |
+| `OPEN_SLOTS` | ledige klokkeslæt på hverdage og lørdage |
 | `PRODUCTS` | varer i webshoppen (`cat` styrer filtret) |
 | `CATS` | filterknapperne i webshoppen |
-| `REVIEWS`, `TEAM` | anmeldelser og medarbejdere |
+| `REVIEWS` | anmeldelser |
 | `FRAGT` | fragtpris og grænsen for fri fragt |
-| `OPEN_SLOTS` | ledige klokkeslæt på hverdage og lørdage |
+
+`PAKKE.price` er den eneste pris på behandlingen. Ændrer du den, følger
+forsiden, bookingen og kvitteringen automatisk med.
 
 Farver, runding og skygger ligger samlet i `:root { … }` øverst i `<style>`.
-Ret fx `--rose` ét sted, og hele sitet følger med.
 
 ## Hvad virker – og hvad er demo
 
 Virker fuldt ud:
 
-* Bookingflow: behandling → størrelse → kalender med ledige tider → kontaktinfo →
-  kvittering med bookingnummer.
+* Booking i tre trin: dato og tid → oplysninger om hunden → dine oplysninger,
+  med kvittering og bookingnummer. Vælger man over 10 kg, får man en venlig
+  besked om at kontakte salonen først.
 * Webshop: filtre, kurv med antal, fragtberegning, kasse med levering eller
   afhentning og ordrekvittering.
 * Kurven huskes mellem besøg (localStorage), og bookinger/ordrer gemmes lokalt.
@@ -88,10 +105,9 @@ Demo indtil der kobles en backend på:
 
 * Bookinger og ordrer sendes ikke automatisk til salonen. På kvitteringen ligger
   en knap, der åbner en færdigskrevet mail/SMS med alle oplysninger.
-* Ledige tider er genereret ud fra datoen (samme dato giver altid samme billede
-  af ledige tider) i stedet for en rigtig kalender.
+* Ledige tider er genereret ud fra datoen i stedet for en rigtig kalender.
 * Der trækkes ingen penge i kassen.
 
 Næste skridt mod produktion: erstat `submitBooking()` og `submitOrder()` med et
-kald til et rigtigt endpoint (fx et bookingsystem eller Stripe), og hent
-`slotsFor()` fra kalenderen i stedet for listen `OPEN_SLOTS`.
+kald til et rigtigt endpoint, og hent `slotsFor()` fra en rigtig kalender i
+stedet for listen `OPEN_SLOTS`.

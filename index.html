@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Misses Hundesalon – hundefrisør i Aarhus</title>
-<meta name="description" content="Misses Hundesalon er en rolig og kærlig hundesalon i Aarhus. Book tid til bad, klip og trimning – og køb skånsomme plejeprodukter i vores webshop.">
+<title>Christianshavns Hundeklip</title>
+<meta name="description" content="Christianshavns Hundeklip er en hjemmesalon for små hunde midt på Christianshavn. Fuld klip og vask til fast pris: 700 kr. Book tid online.">
 <meta name="theme-color" content="#FFF9F7">
 <meta name="format-detection" content="telephone=no">
-<meta name="apple-mobile-web-app-title" content="Misses">
+<meta name="apple-mobile-web-app-title" content="Hundeklip">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta property="og:title" content="Misses Hundesalon">
-<meta property="og:description" content="Hundefrisør i Aarhus. Book tid online og shop skånsom pelspleje.">
+<meta property="og:title" content="Christianshavns Hundeklip">
+<meta property="og:description" content="Tryg og prisvenlig hundeklip til små hunde på Christianshavn. Fuld behandling 700 kr.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="da_DK">
 <meta property="og:image" content="assets/icon-512.png">
@@ -84,7 +84,7 @@ ul,ol{list-style:none;padding:0}
 /* ============================================================
    3. TYPOGRAFI
    ============================================================ */
-h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.15;letter-spacing:-.02em}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:600;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
 h1{font-size:clamp(2.1rem,7vw,3.6rem)}
 h2{font-size:clamp(1.65rem,4.6vw,2.5rem)}
 h3{font-size:clamp(1.12rem,2.6vw,1.35rem)}
@@ -183,8 +183,8 @@ p{color:var(--ink-soft)}
 .logo{display:flex;align-items:center;gap:.6rem;color:var(--rose);flex:none}
 .logo svg{width:38px;height:38px}
 .logo__text{display:flex;flex-direction:column;line-height:1}
-.logo__name{font-family:var(--font-display);font-size:1.18rem;font-weight:600;color:var(--ink);letter-spacing:-.01em}
-.logo__sub{font-size:.55rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.logo__name{font-family:var(--font-display);font-size:1.08rem;font-weight:600;color:var(--ink);letter-spacing:-.01em}
+.logo__sub{font-size:.55rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:3px}
 .nav{display:none;margin-left:auto;align-items:center;gap:.35rem}
 .nav a{padding:.55rem .85rem;border-radius:var(--r-pill);font-size:.94rem;font-weight:500;color:var(--ink-soft);transition:color .2s,background .2s}
 .nav a:hover{color:var(--rose)}
@@ -260,18 +260,36 @@ p{color:var(--ink-soft)}
 .hero__chip .dot{width:9px;height:9px;border-radius:50%;background:var(--sage);flex:none;box-shadow:0 0 0 4px var(--sage-soft)}
 
 /* ============================================================
-   9. PRISER / BEHANDLINGER
+   9. PAKKEN, PRISEN OG FORLØBET
    ============================================================ */
-.price-card{position:relative}
-.price-card__top{display:flex;align-items:flex-start;gap:.9rem}
-.price-card__top>div{display:flex;flex-direction:column;align-items:flex-start;gap:.25rem}
-.price-card h3{margin-bottom:.15rem}
-.price-list{display:grid;gap:.45rem;margin-top:.4rem;padding-top:.85rem;border-top:1px dashed var(--line)}
-.price-row{display:flex;justify-content:space-between;gap:1rem;font-size:.9rem}
-.price-row span:first-child{color:var(--muted)}
-.price-row span:last-child{font-weight:600;font-variant-numeric:tabular-nums}
-.card__foot{margin-top:auto;padding-top:.9rem}
 .ribbon{position:absolute;top:1.1rem;right:1.1rem}
+.pakke{display:grid;gap:clamp(1.2rem,3vw,2.5rem);align-items:start}
+@media(min-width:900px){.pakke{grid-template-columns:1.2fr .8fr}}
+.incl{display:grid;gap:.75rem}
+.incl li{display:flex;gap:1rem;align-items:flex-start;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--r);padding:1.05rem 1.2rem;box-shadow:var(--shadow-sm)}
+.incl strong{font-family:var(--font-display);font-size:1.05rem;font-weight:600;line-height:1.6}
+.pris-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);
+  padding:clamp(1.5rem,3.5vw,2.1rem);box-shadow:var(--shadow);display:grid;gap:.7rem;justify-items:center;text-align:center}
+@media(min-width:900px){.pris-card{position:sticky;top:calc(var(--header-h) + 1.5rem)}}
+.pris{font-family:var(--font-display);font-size:clamp(2.5rem,7vw,3.2rem);font-weight:600;line-height:1;
+  color:var(--rose-dark);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.pris-card .btn{margin-top:.3rem}
+
+.flow{display:grid;gap:1rem}
+@media(min-width:700px){.flow{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.flow{grid-template-columns:repeat(4,1fr)}}
+.flow li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);
+  padding:1.3rem 1.25rem;box-shadow:var(--shadow-sm);display:grid;gap:.4rem;align-content:start}
+.flow__num{font-family:var(--font-display);font-size:.95rem;font-weight:600;color:var(--rose);letter-spacing:.1em}
+.flow h3{font-size:1.05rem}
+
+.pakke-note{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;
+  background:var(--petal);border-radius:var(--r);padding:1rem 1.2rem}
+.pakke-note .card__icon{background:var(--surface)}
+.pakke-note>div{flex:1;min-width:13rem}
+.note{grid-column:1/-1;margin:0;background:var(--sage-soft);border-radius:var(--r-sm);
+  padding:.85rem 1rem;font-size:.88rem;color:#4C6154}
 
 /* ============================================================
    10. SHOP
@@ -481,12 +499,12 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
 <!-- ===== HEADER ===== -->
 <header class="header" id="header">
   <div class="wrap header__inner">
-    <a class="logo" href="#/" aria-label="Misses Hundesalon – til forsiden">
+    <a class="logo" href="#/" aria-label="Christianshavns Hundeklip – til forsiden">
       <!-- Logomærke: minimalistisk hundehoved i én streg -->
       <svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><path d="M50 86.5c-13.4-9.7-20.3-17.2-20.3-24.4 0-6.1 4.7-10 9.7-10 4.2 0 8 2.3 10.6 6.6 2.6-4.3 6.4-6.6 10.6-6.6 5 0 9.7 3.9 9.7 10 0 7.2-6.9 14.7-20.3 24.4z"/><ellipse cx="24.5" cy="40" rx="7.9" ry="10" transform="rotate(-24 24.5 40)"/><ellipse cx="40" cy="30" rx="7.9" ry="10.8" transform="rotate(-8 40 30)"/><ellipse cx="60" cy="30" rx="7.9" ry="10.8" transform="rotate(8 60 30)"/><ellipse cx="75.5" cy="40" rx="7.9" ry="10" transform="rotate(24 75.5 40)"/></svg>
       <span class="logo__text">
-        <span class="logo__name">Misses</span>
-        <span class="logo__sub">Hundesalon</span>
+        <span class="logo__name">Christianshavns</span>
+        <span class="logo__sub">Hundeklip</span>
       </span>
     </a>
 
@@ -552,21 +570,21 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   <div class="hero">
     <div class="wrap hero__grid">
       <div class="hero__copy">
-        <span class="tag"><svg class="ic ic--sm"><use href="#i-paw"/></svg> Hundefrisør i Aarhus C</span>
-        <h1>En <em>kærlig</em> klipning<br>til din bedste ven</h1>
-        <p class="lead">Hos Misses Hundesalon får din hund tid, ro og skånsom pleje – uden stress og uden bur. Book online på under et minut.</p>
+        <span class="tag"><svg class="ic ic--sm"><use href="#i-paw"/></svg> Hjemmesalon på Christianshavn</span>
+        <h1>Tryg og prisvenlig <em>hundeklip</em> på Christianshavn</h1>
+        <p class="lead">Professionel klip og vask af små hunde i rolige, hjemlige omgivelser. Én hund ad gangen – aldrig bur, aldrig ventetid mellem fremmede hunde.</p>
         <div class="btn-row">
           <a class="btn btn--primary" href="#/booking"><svg class="ic ic--sm"><use href="#i-calendar"/></svg> Book en tid</a>
-          <button class="btn btn--ghost" data-scroll="priser">Se priser</button>
+          <button class="btn btn--ghost" data-scroll="pakken">Se hvad der er med</button>
         </div>
         <div class="hero__proof">
-          <div><div class="proof__num">1.400+</div><div class="proof__label">glade hunde</div></div>
-          <div><div class="proof__num">4,9 ★</div><div class="proof__label">på Google</div></div>
-          <div><div class="proof__num">12 år</div><div class="proof__label">i salonen</div></div>
+          <div><div class="proof__num">700 kr.</div><div class="proof__label">fast pris, alt inkl.</div></div>
+          <div><div class="proof__num">1-til-1</div><div class="proof__label">kun din hund</div></div>
+          <div><div class="proof__num">Små racer</div><div class="proof__label">er vores speciale</div></div>
         </div>
       </div>
       <div class="hero__media reveal">
-        <div class="media ar-4-3"><img data-img="hero" alt="Nyklippet hund i Misses Hundesalon" fetchpriority="high" width="800" height="600"></div>
+        <div class="media ar-4-3"><img data-img="hero" alt="Nyklippet lille hund" fetchpriority="high" width="800" height="600"></div>
         <div class="hero__chip">
           <span class="dot"></span>
           <span class="small"><strong>Ledige tider</strong><br><span class="muted">allerede i denne uge</span></span>
@@ -575,56 +593,74 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
     </div>
   </div>
 
-  <!-- Fordele -->
+  <!-- Modul D: Hvorfor vælge os -->
   <div class="section wrap">
     <div class="grid g-3">
       <article class="card card--hover reveal">
+        <div class="card__icon"><svg class="ic"><use href="#i-paw"/></svg></div>
+        <h3>Specialiseret i små hunde</h3>
+        <p class="small">Faciliteter og fremgangsmåde er indrettet 100 % til mindre racer – fra bordhøjde og saksestørrelse til hvor blidt der føntørres.</p>
+      </article>
+      <article class="card card--hover reveal">
         <div class="card__icon"><svg class="ic"><use href="#i-heart"/></svg></div>
-        <h3>Ro frem for tempo</h3>
-        <p class="small">Én hund ad gangen. Vi arbejder i hundens tempo, så besøget bliver en god oplevelse – også for de nervøse.</p>
+        <h3>Rolige rammer</h3>
+        <p class="small">Behandlingen foregår privat på Christianshavn uden forstyrrelser fra andre dyr. Din hund er den eneste i salonen, mens den er her.</p>
       </article>
       <article class="card card--hover reveal">
-        <div class="card__icon"><svg class="ic"><use href="#i-leaf"/></svg></div>
-        <h3>Skånsomme produkter</h3>
-        <p class="small">Parfumefri og pH-tilpasset shampoo uden sulfater. De samme produkter kan du købe med hjem i webshoppen.</p>
-      </article>
-      <article class="card card--hover reveal">
-        <div class="card__icon"><svg class="ic"><use href="#i-scissors"/></svg></div>
-        <h3>Uddannet hundefrisør</h3>
-        <p class="small">12 års erfaring med alt fra puddel og terrier til dobbeltpelsede racer – og altid en ærlig snak om pelsplejen derhjemme.</p>
+        <div class="card__icon"><svg class="ic"><use href="#i-check"/></svg></div>
+        <h3>Fair og gennemskuelig pris</h3>
+        <p class="small">Fast pris på 700 kr. Ingen skjulte tillæg for standardbehandlinger – du ved præcis, hvad regningen lyder på, før vi går i gang.</p>
       </article>
     </div>
   </div>
 
-  <!-- Behandlinger og priser -->
-  <div class="section section--alt" id="priser">
+  <!-- Modul B: Pakken -->
+  <div class="section section--alt" id="pakken">
     <div class="wrap">
-      <div class="head center">
-        <span class="eyebrow center">Behandlinger</span>
-        <h2>Priser der følger pelsen</h2>
-        <p class="lead">Prisen afhænger af din hunds størrelse og pelsens stand. Er du i tvivl, så ring – vi giver gerne et præcist bud.</p>
+      <div class="head">
+        <span class="eyebrow">Ydelsen</span>
+        <h2>Fuld Klip &amp; Pleje til små hunde</h2>
+        <p class="lead">Én pakke, én pris. Behandlingen tilpasses din hunds pels og dine ønsker – ikke en standardiseret udstillingsklipning.</p>
       </div>
-      <div class="grid g-3" id="serviceGrid"></div>
-      <p class="small muted" style="text-align:center;margin-top:1.5rem">Priser er vejledende. Filtret pels afregnes efter tid (275 kr./påbegyndt halve time).</p>
+      <div class="pakke">
+        <ul class="incl" id="inklList"></ul>
+        <aside class="pris-card reveal">
+          <span class="eyebrow center">Fast pris</span>
+          <span class="pris" id="prisTal"></span>
+          <p class="small muted" id="prisMeta"></p>
+          <a class="btn btn--primary btn--full" href="#/booking">Book en tid</a>
+          <p class="small muted">Betaling med MobilePay eller kontant efter behandlingen.</p>
+        </aside>
+      </div>
     </div>
+  </div>
+
+  <!-- Modul C: Sådan forløber et besøg -->
+  <div class="section wrap">
+    <div class="head center">
+      <span class="eyebrow center">Sådan foregår det</span>
+      <h2>Fra aflevering til afhentning</h2>
+      <p class="lead">Fire trin – og masser af pauser undervejs.</p>
+    </div>
+    <ol class="flow" id="flowList"></ol>
   </div>
 
   <!-- Om-teaser -->
-  <div class="section wrap">
+  <div class="section wrap" style="padding-top:0">
     <div class="split">
       <div class="split__media reveal">
-        <div class="media ar-4-3"><img data-img="salon" alt="Salonen indefra med lyse farver og planter" loading="lazy" width="800" height="600"></div>
+        <div class="media ar-4-3"><img data-img="salon" alt="Hjemmesalonen indefra" loading="lazy" width="800" height="600"></div>
       </div>
       <div class="stack reveal">
-        <span class="eyebrow">Om Misses</span>
-        <h2>Et lille sted med god tid</h2>
-        <p>Misses Hundesalon startede i 2013 i et lille lokale på Blomstervænget – med én saks, én føntørrer og en gammel gravhund ved navn Misse, som stadig er salonens logo og maskot.</p>
+        <span class="eyebrow">Om salonen</span>
+        <h2>En hjemmesalon, ikke en butik</h2>
+        <p>Christianshavns Hundeklip er en lille hjemmesalon midt på Christianshavn. Her er ingen skranke, ingen kø og ingen bure – bare et roligt rum, hvor der er tid til din hund.</p>
         <ul class="info-list">
-          <li><svg class="ic ic--sm"><use href="#i-check"/></svg> Ingen bure – hundene venter hos os i salonen</li>
-          <li><svg class="ic ic--sm"><use href="#i-check"/></svg> Fast tid, så I ikke skal vente sammen med andre hunde</li>
-          <li><svg class="ic ic--sm"><use href="#i-check"/></svg> Gratis hvalpe-introduktion, inden den første rigtige klipning</li>
+          <li><svg class="ic ic--sm"><use href="#i-check"/></svg> Godbidder, vandpauser og positiv forstærkning undervejs</li>
+          <li><svg class="ic ic--sm"><use href="#i-check"/></svg> Adgang til have, så hunden kan strække ben efter klippet</li>
+          <li><svg class="ic ic--sm"><use href="#i-check"/></svg> Vi taler om længde og stil, før saksen kommer frem</li>
         </ul>
-        <div class="btn-row"><a class="btn btn--ghost" href="#/om">Læs vores historie <svg class="ic ic--sm"><use href="#i-arrow"/></svg></a></div>
+        <div class="btn-row"><a class="btn btn--ghost" href="#/om">Læs mere om os <svg class="ic ic--sm"><use href="#i-arrow"/></svg></a></div>
       </div>
     </div>
   </div>
@@ -633,12 +669,12 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   <div class="section wrap" style="padding-top:0">
     <div class="head center">
       <span class="eyebrow center">Før &amp; efter</span>
-      <h2>Nogle af vores kunder</h2>
+      <h2>Nogle af hundene her fra kvarteret</h2>
     </div>
     <div class="gallery">
-      <div class="media ar-1-1 reveal"><img data-img="galleri1" alt="Nyklippet hund" loading="lazy" width="500" height="500"></div>
-      <div class="media ar-1-1 reveal"><img data-img="galleri2" alt="Hund under børstning" loading="lazy" width="500" height="500"></div>
-      <div class="media ar-1-1 reveal"><img data-img="galleri3" alt="Hvalp med sløjfe" loading="lazy" width="500" height="500"></div>
+      <div class="media ar-1-1 reveal"><img data-img="galleri1" alt="Nyklippet shih tzu" loading="lazy" width="500" height="500"></div>
+      <div class="media ar-1-1 reveal"><img data-img="galleri2" alt="Lille hund under børstning" loading="lazy" width="500" height="500"></div>
+      <div class="media ar-1-1 reveal"><img data-img="galleri3" alt="Hvalp klar til klip" loading="lazy" width="500" height="500"></div>
       <div class="media ar-1-1 reveal"><img data-img="galleri4" alt="Glad hund efter bad" loading="lazy" width="500" height="500"></div>
     </div>
   </div>
@@ -648,8 +684,8 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
     <div class="wrap">
       <div class="head center">
         <span class="eyebrow center">Webshop</span>
-        <h2>Pelspleje til hjemmebrug</h2>
-        <p class="lead">De samme produkter, vi bruger i salonen. Fri fragt over 499 kr. – og altid klar til afhentning samme dag.</p>
+        <h2>Pelspleje til de små</h2>
+        <p class="lead">De samme produkter, som bruges på din hund her i salonen. Hent gratis på Christianshavn, eller få det sendt.</p>
       </div>
       <div class="grid g-4" id="shopTeaser"></div>
       <div class="btn-row" style="justify-content:center;margin-top:2rem">
@@ -675,11 +711,13 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
         <h2>Ofte stillede spørgsmål</h2>
       </div>
       <div class="faq">
-        <details><summary>Hvor lang tid tager en behandling?</summary><p>En fuld behandling tager typisk 1½–3 timer alt efter race og pelsens stand. Du får en forventet tid, når du booker, og en besked når hunden er klar til afhentning.</p></details>
-        <details><summary>Skal min hund være vaccineret?</summary><p>Ja. Vi beder om, at din hund er vaccineret efter dyrlægens anbefaling og fri for lopper. Er hunden syg, aflyser vi gerne uden beregning.</p></details>
-        <details><summary>Hvad hvis pelsen er filtret?</summary><p>Vi filtrer aldrig en hund igennem en smertefuld udredning. Er filten tæt, klipper vi kort ned – det er altid dyrevelfærden, der bestemmer. Ekstra tid afregnes med 275 kr. pr. påbegyndt halve time.</p></details>
-        <details><summary>Kan jeg aflyse min tid?</summary><p>Ja, indtil 24 timer før aftalt tid – bare skriv eller ring. Udeblivelse uden afbud faktureres med 50 % af behandlingens pris.</p></details>
-        <details><summary>Hvordan betaler jeg?</summary><p>I salonen tager vi kort og MobilePay. I webshoppen betaler du med kort, MobilePay eller Apple Pay ved afhentning eller levering.</p></details>
+        <details><summary>Hvor små skal hunden være?</summary><p>Vi er specialiseret i små racer – typisk op til omkring 10 kg. Shih tzu, bichon, malteser, cavalier, puddel, chihuahua og gravhund er hverdag her. Er du i tvivl, om din hund passer ind, så skriv eller ring, inden du booker.</p></details>
+        <details><summary>Hvad koster det, og er der tillæg?</summary><p>Fuld Klip &amp; Pleje koster 700 kr. Prisen dækker bad, tørring, klip, udredning og hygiejnetrim. Der er ingen tillæg for en standardbehandling. Er pelsen usædvanligt filtret, aftaler vi altid prisen med dig, før vi går i gang.</p></details>
+        <details><summary>Hvor lang tid tager et besøg?</summary><p>Regn med 2–3 timer. Din hund er den eneste i salonen imens, så tempoet følger hunden – med pauser, vand og godbidder undervejs.</p></details>
+        <details><summary>Hvad sker der, hvis pelsen er filtret?</summary><p>Vi udreder skånsomt, særligt bag ørerne og under benene. Sidder filten for tæt til, at det kan gøres uden ubehag, klipper vi kort ned i stedet. Dyrevelfærden bestemmer – og du får altid besked først.</p></details>
+        <details><summary>Skal min hund være vaccineret?</summary><p>Ja. Din hund skal være vaccineret efter dyrlægens anbefaling og fri for lopper. Er hunden syg, flytter vi gerne tiden uden beregning.</p></details>
+        <details><summary>Hvordan betaler jeg?</summary><p>Med MobilePay eller kontant, når du henter hunden. I webshoppen betaler du ved afhentning eller levering.</p></details>
+        <details><summary>Hvor ligger salonen præcis?</summary><p>Midt på Christianshavn, få minutters gang fra metroen. Da det er en hjemmesalon, sender vi den præcise adresse sammen med din bookingbekræftelse.</p></details>
       </div>
     </div>
   </div>
@@ -688,8 +726,8 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   <div class="section wrap">
     <div class="cta reveal">
       <span class="eyebrow center">Klar?</span>
-      <h2>Book din hunds næste forkælelse</h2>
-      <p class="lead" style="max-width:46ch">Vælg behandling, dato og tid på under et minut. Du får en bekræftelse med det samme.</p>
+      <h2>Book din hunds næste klip</h2>
+      <p class="lead" style="max-width:46ch">Vælg dag og tid på under et minut. Du får en bekræftelse med adressen med det samme.</p>
       <div class="btn-row" style="justify-content:center">
         <a class="btn btn--primary" href="#/booking"><svg class="ic ic--sm"><use href="#i-calendar"/></svg> Book en tid</a>
         <a class="btn btn--ghost" href="tel:+4512345678"><svg class="ic ic--sm"><use href="#i-phone"/></svg> 12 34 56 78</a>
@@ -705,23 +743,23 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   <div class="section wrap">
     <div class="head">
       <span class="eyebrow">Om os</span>
-      <h1>Salonen, hvor hunden bestemmer tempoet</h1>
-      <p class="lead">Misses Hundesalon er en lille salon på Blomstervænget i Aarhus C. Vi tager én hund ad gangen, fordi vi tror på, at god pelspleje starter med en tryg hund.</p>
+      <h1>Hundeklip i hjemlige rammer på Christianshavn</h1>
+      <p class="lead">Christianshavns Hundeklip er en lille hjemmesalon for små hunde. Én hund ad gangen, fast pris og god tid – et personligt alternativ til de store saloner.</p>
     </div>
-    <div class="media ar-16-9 reveal"><img data-img="omhero" alt="Misses Hundesalon set udefra" loading="lazy" width="1200" height="675"></div>
+    <div class="media ar-16-9 reveal"><img data-img="omhero" alt="Christianshavns Hundeklip" loading="lazy" width="1200" height="675"></div>
   </div>
 
   <div class="section wrap" style="padding-top:0">
     <div class="split split--rev">
       <div class="split__media reveal">
-        <div class="media ar-3-4"><img data-img="portraet" alt="Michelle, indehaver af Misses Hundesalon" loading="lazy" width="600" height="800"></div>
+        <div class="media ar-3-4"><img data-img="portraet" alt="Hundefrisøren bag Christianshavns Hundeklip" loading="lazy" width="600" height="800"></div>
       </div>
       <div class="stack reveal">
         <span class="eyebrow">Historien</span>
-        <h2>Det begyndte med Misse</h2>
-        <p>Michelle "Misse" Sørensen åbnede salonen i 2013, efter ti år som veterinærsygeplejerske. Navnet kommer fra familiens gravhund, der lå i vinduet hver eneste dag og holdt øje med kunderne – og som stadig er tegnet ind i vores logo.</p>
-        <p>I dag er vi tre om at klippe, bade og børste, men princippet er det samme som dengang: god tid, ærlig rådgivning og ingen hunde, der venter i bur. Vi booker med luft imellem tiderne, så en nervøs hund må bruge det kvarter ekstra, den har brug for.</p>
-        <div class="btn-row"><a class="btn btn--primary" href="#/booking">Book en tid hos os</a></div>
+        <h2>Hvorfor hjemmesalon?</h2>
+        <p>Jeg har klippet hunde i mange år, og det, der altid gik mig på i de store saloner, var lyden: fønere, klippemaskiner og andre hunde, der ventede i bur. Små hunde bliver hurtigt overvældet af det.</p>
+        <p>Derfor tager jeg kun én hund ad gangen, hjemme hos mig selv på Christianshavn. Der er ro, der er tid til pauser, og der er en have at strække ben i bagefter. Prisen er den samme for alle små hunde – 700 kr. for hele behandlingen – så du ved, hvad du får, allerede når du booker.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#/booking">Book en tid</a></div>
       </div>
     </div>
   </div>
@@ -729,38 +767,30 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   <div class="section section--alt">
     <div class="wrap">
       <div class="head center">
-        <span class="eyebrow center">Værdier</span>
-        <h2>Sådan arbejder vi</h2>
+        <span class="eyebrow center">Sådan arbejder vi</span>
+        <h2>Tre ting, der aldrig bliver lavet om</h2>
       </div>
       <div class="grid g-3">
-        <article class="card reveal"><div class="card__icon"><svg class="ic"><use href="#i-heart"/></svg></div><h3>Tryghed først</h3><p class="small">Vi presser aldrig en hund igennem en behandling. Går det ikke i dag, deler vi den op og prøver igen – uden ekstra regning.</p></article>
-        <article class="card reveal"><div class="card__icon"><svg class="ic"><use href="#i-drop"/></svg></div><h3>Rene produkter</h3><p class="small">Parfumefri, sulfatfri og dyrevelfærdstestet. Vi sælger kun det, vi selv bruger på hundene i salonen.</p></article>
-        <article class="card reveal"><div class="card__icon"><svg class="ic"><use href="#i-sparkle"/></svg></div><h3>Ærlig rådgivning</h3><p class="small">Du får altid at vide, hvad pelsen har brug for – også når svaret er "vent tre uger" eller "det kan du selv klare hjemme".</p></article>
+        <article class="card reveal"><div class="card__icon"><svg class="ic"><use href="#i-heart"/></svg></div><h3>Hunden bestemmer tempoet</h3><p class="small">Ingen hund bliver presset igennem en behandling. Går det ikke i dag, deler vi den op og tager resten en anden dag – uden ekstra regning.</p></article>
+        <article class="card reveal"><div class="card__icon"><svg class="ic"><use href="#i-drop"/></svg></div><h3>Skånsomme produkter</h3><p class="small">Shampoo og balsam vælges efter pelstype – parfumefrit og sulfatfrit til de sarte. De samme produkter kan købes med hjem.</p></article>
+        <article class="card reveal"><div class="card__icon"><svg class="ic"><use href="#i-check"/></svg></div><h3>Prisen står fast</h3><p class="small">700 kr. for en fuld behandling. Kræver pelsen usædvanligt meget arbejde, hører du det på forhånd – aldrig som en overraskelse bagefter.</p></article>
       </div>
     </div>
   </div>
 
   <div class="section wrap">
-    <div class="head center">
-      <span class="eyebrow center">Teamet</span>
-      <h2>Hænderne i salonen</h2>
-    </div>
-    <div class="grid g-3" id="teamGrid"></div>
-  </div>
-
-  <div class="section wrap" style="padding-top:0">
     <div class="split">
-      <div class="split__media reveal"><div class="media ar-4-3"><img data-img="salon2" alt="Vaskeområdet i salonen" loading="lazy" width="800" height="600"></div></div>
+      <div class="split__media reveal"><div class="media ar-4-3"><img data-img="haven" alt="Haven bag salonen" loading="lazy" width="800" height="600"></div></div>
       <div class="stack reveal">
         <span class="eyebrow">Find os</span>
-        <h2>Kig forbi på Blomstervænget</h2>
+        <h2>Midt på Christianshavn</h2>
         <ul class="info-list">
-          <li><svg class="ic ic--sm"><use href="#i-pin"/></svg> <span>Blomstervænget 12, st.<br>8000 Aarhus C</span></li>
-          <li><svg class="ic ic--sm"><use href="#i-clock"/></svg> <span>Man–fre 9.00–17.00<br>Lørdag 9.00–14.00 · Søndag lukket</span></li>
+          <li><svg class="ic ic--sm"><use href="#i-pin"/></svg> <span>Christianshavn, 1400 København K<br><span class="muted">Præcis adresse sendes med din bekræftelse</span></span></li>
+          <li><svg class="ic ic--sm"><use href="#i-clock"/></svg> <span>Man–fre 8.00–18.00<br>Lørdag 9.00–15.00 · Søndag lukket</span></li>
           <li><svg class="ic ic--sm"><use href="#i-phone"/></svg> <a href="tel:+4512345678">12 34 56 78</a></li>
-          <li><svg class="ic ic--sm"><use href="#i-mail"/></svg> <a href="mailto:hej@misseshundesalon.dk">hej@misseshundesalon.dk</a></li>
+          <li><svg class="ic ic--sm"><use href="#i-mail"/></svg> <a href="mailto:hej@kbhhundeklip.dk">hej@kbhhundeklip.dk</a></li>
         </ul>
-        <p class="small muted">Der er gratis parkering i gården og 4 minutters gang fra letbanen ved Nørreport.</p>
+        <p class="small muted">Fem minutters gang fra Christianshavn St. Der er betalingsparkering i gaden.</p>
       </div>
     </div>
   </div>
@@ -773,8 +803,8 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   <div class="section wrap">
     <div class="head">
       <span class="eyebrow">Webshop</span>
-      <h1>Pelspleje &amp; forkælelse</h1>
-      <p class="lead">Skånsomme produkter, godt værktøj og klippekort til salonen. Fri fragt over 499 kr., ellers 49 kr. – eller hent gratis i salonen.</p>
+      <h1>Pelspleje til små hunde</h1>
+      <p class="lead">Skånsomme produkter og godt værktøj i str. til små hunde. Fri fragt over 499 kr., ellers 49 kr. – eller hent gratis på Christianshavn.</p>
     </div>
     <div class="filters" id="filters" role="group" aria-label="Filtrér produkter"></div>
     <div class="grid g-4" id="productGrid"></div>
@@ -789,7 +819,7 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
     <div class="head">
       <span class="eyebrow">Booking</span>
       <h1 id="bookingTitle">Book en tid</h1>
-      <p class="lead" id="bookingLead">Fire hurtige trin. Du får en bekræftelse med det samme – og en påmindelse dagen før.</p>
+      <p class="lead" id="bookingLead">Tre hurtige trin. Du får en bekræftelse med salonens adresse med det samme – og en påmindelse dagen før.</p>
     </div>
     <div class="steps" id="steps" aria-hidden="true"></div>
     <div id="bookingBody"></div>
@@ -811,11 +841,11 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   <div class="wrap">
     <div class="footer__grid">
       <div>
-        <a class="logo" href="#/" aria-label="Misses Hundesalon">
+        <a class="logo" href="#/" aria-label="Christianshavns Hundeklip">
           <svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><path d="M50 86.5c-13.4-9.7-20.3-17.2-20.3-24.4 0-6.1 4.7-10 9.7-10 4.2 0 8 2.3 10.6 6.6 2.6-4.3 6.4-6.6 10.6-6.6 5 0 9.7 3.9 9.7 10 0 7.2-6.9 14.7-20.3 24.4z"/><ellipse cx="24.5" cy="40" rx="7.9" ry="10" transform="rotate(-24 24.5 40)"/><ellipse cx="40" cy="30" rx="7.9" ry="10.8" transform="rotate(-8 40 30)"/><ellipse cx="60" cy="30" rx="7.9" ry="10.8" transform="rotate(8 60 30)"/><ellipse cx="75.5" cy="40" rx="7.9" ry="10" transform="rotate(24 75.5 40)"/></svg>
-          <span class="logo__text"><span class="logo__name">Misses</span><span class="logo__sub">Hundesalon</span></span>
+          <span class="logo__text"><span class="logo__name">Christianshavns</span><span class="logo__sub">Hundeklip</span></span>
         </a>
-        <p style="margin-top:1rem;max-width:34ch">En lille hundesalon i Aarhus C med god tid til hver eneste hund.</p>
+        <p style="margin-top:1rem;max-width:34ch">En hjemmesalon for små hunde midt på Christianshavn. Én hund ad gangen, fast pris på 700 kr.</p>
         <div class="socials" style="margin-top:1.2rem">
           <a href="#/" aria-label="Instagram"><svg class="ic ic--sm"><use href="#i-instagram"/></svg></a>
           <a href="#/" aria-label="Facebook"><svg class="ic ic--sm"><use href="#i-facebook"/></svg></a>
@@ -833,22 +863,22 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
       <div>
         <h4>Kontakt</h4>
         <ul class="stack">
-          <li>Blomstervænget 12, st.<br>8000 Aarhus C</li>
+          <li>Christianshavn, 1400 København K<br><span class="muted">Adresse sendes med bekræftelsen</span></li>
           <li><a href="tel:+4512345678">12 34 56 78</a></li>
-          <li><a href="mailto:hej@misseshundesalon.dk">hej@misseshundesalon.dk</a></li>
+          <li><a href="mailto:hej@kbhhundeklip.dk">hej@kbhhundeklip.dk</a></li>
         </ul>
       </div>
       <div>
         <h4>Åbningstider</h4>
         <ul class="stack">
-          <li>Man–fre 9.00–17.00</li>
-          <li>Lørdag 9.00–14.00</li>
+          <li>Man–fre 8.00–18.00</li>
+          <li>Lørdag 9.00–15.00</li>
           <li>Søndag lukket</li>
         </ul>
       </div>
     </div>
     <div class="footer__bottom">
-      <span>© <span id="year">2026</span> Misses Hundesalon · CVR 12345678</span>
+      <span>© <span id="year">2026</span> Christianshavns Hundeklip · CVR 12345678</span>
       <span>Demo/POC – bestillinger sendes ikke videre</span>
     </div>
   </div>
@@ -864,11 +894,12 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
      1. STAMDATA – ret salonens oplysninger her
      ============================================================ */
   const SALON = {
-    name: 'Misses Hundesalon',
+    name: 'Christianshavns Hundeklip',
+    handle: 'kbhhundeklip',
     phone: '12 34 56 78',
     phoneHref: '+4512345678',
-    mail: 'hej@misseshundesalon.dk',
-    address: 'Blomstervænget 12, st., 8000 Aarhus C'
+    mail: 'hej@kbhhundeklip.dk',
+    area: 'Christianshavn, 1400 København K'
   };
 
   const FRAGT = { pris: 49, gratisOver: 499 };
@@ -880,60 +911,63 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
      Er filen ikke uploadet endnu (eller mangler), tegnes der
      automatisk en pastelfarvet placeholder i stedet – layoutet
      hopper aldrig, fordi hvert billede har et fast format.
+     "tone" (0–4) låser placeholderens farve og kan udelades.
      ------------------------------------------------------------ */
   const IMAGES = {
-    hero:      { src: 'assets/hero.jpg',            label: 'Nyklippet hund', tone: 0 },
-    salon:     { src: 'assets/salon.jpg',           label: 'Salonen' },
-    salon2:    { src: 'assets/salon-2.jpg',         label: 'Vaskeområdet' },
-    omhero:    { src: 'assets/om-hero.jpg',         label: 'Misses Hundesalon', tone: 0 },
-    portraet:  { src: 'assets/michelle.jpg',        label: 'Michelle' },
-    galleri1:  { src: 'assets/galleri-1.jpg',       label: 'Puddel' },
-    galleri2:  { src: 'assets/galleri-2.jpg',       label: 'Børstning' },
-    galleri3:  { src: 'assets/galleri-3.jpg',       label: 'Hvalp' },
-    galleri4:  { src: 'assets/galleri-4.jpg',       label: 'Efter bad' },
-    team1:     { src: 'assets/team-1.jpg',          label: 'Michelle' },
-    team2:     { src: 'assets/team-2.jpg',          label: 'Sara' },
-    team3:     { src: 'assets/team-3.jpg',          label: 'Freja' },
-    p_shampoo: { src: 'assets/p-shampoo.jpg',       label: 'Shampoo' },
-    p_balsam:  { src: 'assets/p-balsam.jpg',        label: 'Balsam' },
-    p_boerste: { src: 'assets/p-boerste.jpg',       label: 'Pelsbørste' },
-    p_kam:     { src: 'assets/p-kam.jpg',           label: 'Underuldskam' },
-    p_toerkl:  { src: 'assets/p-toerklaede.jpg',    label: 'Halstørklæde' },
-    p_pote:    { src: 'assets/p-potebalsam.jpg',    label: 'Potebalsam' },
-    p_oere:    { src: 'assets/p-oererens.jpg',      label: 'Ørerens' },
-    p_godbid:  { src: 'assets/p-godbidder.jpg',     label: 'Godbidder' },
-    p_klip:    { src: 'assets/p-klippekort.jpg',    label: 'Klippekort' },
-    p_gave:    { src: 'assets/p-gavekort.jpg',      label: 'Gavekort' },
-    p_pakke:   { src: 'assets/p-forkaelelse.jpg',   label: 'Forkælelsesdag' },
-    p_spa:     { src: 'assets/p-spa.jpg',           label: 'Spa-tilvalg' }
+    hero:      { src: 'assets/hero.jpg',          label: 'Nyklippet lille hund', tone: 0 },
+    salon:     { src: 'assets/salon.jpg',         label: 'Hjemmesalonen' },
+    haven:     { src: 'assets/haven.jpg',         label: 'Haven' },
+    omhero:    { src: 'assets/om-hero.jpg',       label: 'Christianshavns Hundeklip', tone: 0 },
+    portraet:  { src: 'assets/hundefrisoer.jpg',  label: 'Hundefrisøren' },
+    galleri1:  { src: 'assets/galleri-1.jpg',     label: 'Shih tzu' },
+    galleri2:  { src: 'assets/galleri-2.jpg',     label: 'Børstning' },
+    galleri3:  { src: 'assets/galleri-3.jpg',     label: 'Hvalp' },
+    galleri4:  { src: 'assets/galleri-4.jpg',     label: 'Efter bad' },
+    p_shampoo: { src: 'assets/p-shampoo.jpg',     label: 'Shampoo' },
+    p_balsam:  { src: 'assets/p-balsam.jpg',      label: 'Balsam' },
+    p_boerste: { src: 'assets/p-boerste.jpg',     label: 'Pelsbørste' },
+    p_kam:     { src: 'assets/p-kam.jpg',         label: 'Redekam' },
+    p_toerkl:  { src: 'assets/p-toerklaede.jpg',  label: 'Halstørklæde' },
+    p_pote:    { src: 'assets/p-potebalsam.jpg',  label: 'Potebalsam' },
+    p_oere:    { src: 'assets/p-oererens.jpg',    label: 'Ørerens' },
+    p_godbid:  { src: 'assets/p-godbidder.jpg',   label: 'Godbidder' },
+    p_gave:    { src: 'assets/p-gavekort.jpg',    label: 'Gavekort' }
   };
 
-  /* Behandlinger. Priser pr. hundestørrelse. */
-  const SIZES = [
-    { id: 'lille',  label: 'Lille hund',  meta: 'op til 10 kg – fx gravhund, chihuahua' },
-    { id: 'mellem', label: 'Mellem hund', meta: '10–25 kg – fx cocker, border collie' },
-    { id: 'stor',   label: 'Stor hund',   meta: 'over 25 kg – fx schæfer, golden retriever' }
-  ];
+  /* ------------------------------------------------------------
+     Ydelsen: én pakke, én fast pris.
+     Ret pris, varighed og indhold her – teksten følger med
+     på forsiden, i bookingen og på kvitteringen.
+     ------------------------------------------------------------ */
+  const PAKKE = {
+    name: 'Fuld Klip & Pleje',
+    audience: 'Små hunde',
+    price: 700,
+    dur: 'ca. 2–3 timer',
+    includes: [
+      { icon: 'i-drop', title: 'Skånsomt bad',
+        text: 'Vask med plejende shampoo tilpasset pelsen, grundig skylning omkring ansigt og ører samt håndklæde- og føntørring, så underulden er helt tør.' },
+      { icon: 'i-scissors', title: 'Klip og styling',
+        text: 'Maskine- og sakseklip af krop og ben. Pelsen formes efter dine ønsker med fokus på et let og naturligt hverdagsudtryk.' },
+      { icon: 'i-leaf', title: 'Pelsudredning',
+        text: 'Skånsom fjernelse af filtre og knuder – særligt på de udsatte steder bag ørerne og under benene.' },
+      { icon: 'i-paw', title: 'Hygiejne- og potetrim',
+        text: 'Studsning af hår mellem trædepuder, renklipning af poter og soignering omkring bagdel og intimområde.' },
+      { icon: 'i-heart', title: 'Tryg 1-til-1 oplevelse',
+        text: 'Ingen stress og ingen ventetid i bur. Din hund er den eneste i salonen og får pauser, vand og godbidder undervejs.' }
+    ]
+  };
 
-  const SERVICES = [
-    { id: 'fuld',   name: 'Fuld behandling', icon: 'i-sparkle', badge: 'Mest valgt',
-      desc: 'Bad, klip, føn, ører, kløer og pote-trim. Hele pakken.',
-      dur: '90–150 min', prices: { lille: 449, mellem: 599, stor: 749 } },
-    { id: 'bad',    name: 'Bad & børst', icon: 'i-drop',
-      desc: 'Skånsomt bad, udredning, føntørring og børstning.',
-      dur: '45–75 min', prices: { lille: 249, mellem: 329, stor: 399 } },
-    { id: 'trim',   name: 'Håndtrimning', icon: 'i-scissors',
-      desc: 'Trimning af ru- og strithårede racer, hvor pelsen skal blive.',
-      dur: '90–180 min', prices: { lille: 549, mellem: 699, stor: 849 } },
-    { id: 'deshed', name: 'Deshedding-kur', icon: 'i-leaf',
-      desc: 'Fjerner løs underuld på dobbeltpelsede racer. Perfekt til fældesæson.',
-      dur: '60–90 min', prices: { lille: 349, mellem: 449, stor: 549 } },
-    { id: 'poter',  name: 'Kløer & poter', icon: 'i-paw',
-      desc: 'Klipning af kløer, trimning mellem trædepuder og potebalsam.',
-      dur: '15–20 min', prices: { lille: 149, mellem: 149, stor: 149 } },
-    { id: 'hvalp',  name: 'Hvalpens første gang', icon: 'i-heart', badge: 'Til hvalpe',
-      desc: 'Rolig introduktion til lyde, bord og føntørrer. Uden klipning.',
-      dur: '30 min', prices: { lille: 199, mellem: 199, stor: 199 } }
+  /* Sådan forløber et besøg */
+  const FORLOEB = [
+    { title: 'Aflevering og forventningsafstemning',
+      text: 'Vi tager en kort snak om din hunds behov og dine ønsker til længde og stil.' },
+    { title: 'Bad og tørring',
+      text: 'Hunden vaskes grundigt, tørres og børstes igennem, så pelsen er klar til saksen.' },
+    { title: 'Klipning og detaljearbejde',
+      text: 'Pelsen klippes og formes, poterne studses, og hygiejneområderne renses.' },
+    { title: 'Afhentning',
+      text: 'Du får en glad, ren og velduftende hund med hjem – og et par ord med på vejen om pelsen.' }
   ];
 
   const CATS = [
@@ -941,34 +975,25 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
     { id: 'pleje',     label: 'Pelspleje' },
     { id: 'tilbehor',  label: 'Tilbehør' },
     { id: 'godbidder', label: 'Godbidder' },
-    { id: 'pakker',    label: 'Klippekort & gavekort' }
+    { id: 'gavekort',  label: 'Gavekort' }
   ];
 
   const PRODUCTS = [
-    { id: 'sh01', name: 'Blid hvalpeshampoo, 500 ml', cat: 'pleje',     price: 129, img: 'p_shampoo', badge: 'Bestseller', desc: 'Parfumefri og sulfatfri. Til de allerførste bade.' },
-    { id: 'ba01', name: 'Plejebalsam med havre, 500 ml', cat: 'pleje',  price: 139, img: 'p_balsam',  desc: 'Blødgør pelsen og gør udredning nemmere.' },
-    { id: 'bo01', name: 'Pelsbørste i bambus', cat: 'tilbehor',         price: 189, img: 'p_boerste', desc: 'Bløde stålpinde med afrundede spidser.' },
-    { id: 'ka01', name: 'Kam til underuld', cat: 'tilbehor',            price: 149, before: 179, img: 'p_kam', desc: 'Trækker den løse underuld ud uden at klippe.' },
-    { id: 'to01', name: 'Halstørklæde "Rosé"', cat: 'tilbehor',         price: 89,  img: 'p_toerkl', desc: 'Vaskbart bomuldstørklæde i støvet rosa.' },
-    { id: 'po01', name: 'Potebalsam, 60 ml', cat: 'pleje',              price: 99,  img: 'p_pote',   desc: 'Beskytter trædepuder mod salt, frost og asfalt.' },
-    { id: 'oe01', name: 'Ørerens, 200 ml', cat: 'pleje',                price: 109, img: 'p_oere',   desc: 'Mild rens til ugentlig pleje af øregangen.' },
-    { id: 'go01', name: 'Godbidder med laks, 200 g', cat: 'godbidder',  price: 69,  img: 'p_godbid', desc: 'Økologisk, kornfri og delbar til træning.' },
-    { id: 'kl01', name: 'Klippekort: 5 × Bad & børst', cat: 'pakker',   price: 1145, before: 1245, img: 'p_klip', badge: 'Spar 100 kr.', desc: 'Fem bade til lille hund. Gælder i 12 måneder.' },
-    { id: 'ga01', name: 'Gavekort 500 kr.', cat: 'pakker',              price: 500, img: 'p_gave',   desc: 'Sendes på mail som pdf. Gælder i 3 år.' },
-    { id: 'fo01', name: 'Forkælelsesdag', cat: 'pakker',                price: 699, img: 'p_pakke',  desc: 'Fuld behandling + spa-bad + halstørklæde med hjem.' },
-    { id: 'sp01', name: 'Spa-tilvalg til behandling', cat: 'pakker',    price: 149, img: 'p_spa',    desc: 'Mudderpakning og massage – købes med til din tid.' }
+    { id: 'sh01', name: 'Mild shampoo til små hunde, 500 ml', cat: 'pleje',    price: 129, img: 'p_shampoo', badge: 'Bestseller', desc: 'Parfumefri og sulfatfri. Den vi selv bruger i salonen.' },
+    { id: 'ba01', name: 'Plejebalsam med havre, 500 ml', cat: 'pleje',         price: 139, img: 'p_balsam',  desc: 'Blødgør pelsen og gør udredning hjemme nemmere.' },
+    { id: 'bo01', name: 'Lille pelsbørste i bambus', cat: 'tilbehor',          price: 179, img: 'p_boerste', desc: 'Bløde stålpinde med afrundede spidser. Str. til små racer.' },
+    { id: 'ka01', name: 'Redekam til filtret pels', cat: 'tilbehor',           price: 129, before: 159, img: 'p_kam', desc: 'Løsner knuder bag ører og under ben uden at rive.' },
+    { id: 'to01', name: 'Halstørklæde "Christianshavn"', cat: 'tilbehor',      price: 89,  img: 'p_toerkl', desc: 'Vaskbart bomuldstørklæde i støvet rosa.' },
+    { id: 'po01', name: 'Potebalsam, 60 ml', cat: 'pleje',                     price: 99,  img: 'p_pote',   desc: 'Beskytter trædepuder mod salt, frost og brosten.' },
+    { id: 'oe01', name: 'Ørerens, 200 ml', cat: 'pleje',                       price: 109, img: 'p_oere',   desc: 'Mild rens til ugentlig pleje af øregangen.' },
+    { id: 'go01', name: 'Godbidder med laks, 200 g', cat: 'godbidder',         price: 69,  img: 'p_godbid', desc: 'Kornfri og delbar – de samme, hunden får her.' },
+    { id: 'ga01', name: 'Gavekort: Fuld Klip & Pleje', cat: 'gavekort',        price: 700, img: 'p_gave',   badge: 'Populær gave', desc: 'En hel behandling til en lille hund. Sendes på mail og gælder i 3 år.' }
   ];
 
   const REVIEWS = [
-    { text: 'Vores nervøse puddel plejede at ryste i timevis efter et salonbesøg. Her går hun frivilligt ind ad døren.', who: 'Line & Bella', meta: 'Puddel, 4 år', img: 'galleri1' },
-    { text: 'De tog sig tid til vores hvalp uden at presse noget igennem. Ærlig rådgivning og en helt fantastisk klipning.', who: 'Martin', meta: 'Cocker spaniel, 6 mdr.', img: 'galleri3' },
-    { text: 'Vi kører 40 minutter forbi tre andre saloner for at komme her. Det siger vist alt.', who: 'Rikke & Sofus', meta: 'Golden retriever, 7 år', img: 'galleri4' }
-  ];
-
-  const TEAM = [
-    { name: 'Michelle "Misse" Sørensen', role: 'Indehaver & hundefrisør', img: 'team1', bio: 'Uddannet veterinærsygeplejerske. Elsker de svære pelse og de nervøse hunde.' },
-    { name: 'Sara Bak',  role: 'Hundefrisør', img: 'team2', bio: 'Specialist i håndtrimning af ruhårede racer og terriere.' },
-    { name: 'Freja Holm', role: 'Elev & badeansvarlig', img: 'team3', bio: 'Står for bad, føn og alle de gode kløe-pauser undervejs.' }
+    { text: 'Vores shih tzu rystede altid i timevis efter et salonbesøg. Her går hun frivilligt ind ad døren – der er bare ro.', who: 'Line & Vega', meta: 'Shih tzu, 4 år', img: 'galleri1' },
+    { text: 'Fast pris, ingen tillæg og en klipning der faktisk ligner det, vi bad om. Vi kommer ikke andre steder.', who: 'Martin', meta: 'Bichon frisé, 6 år', img: 'galleri3' },
+    { text: 'Vi bor på Amager og går forbi tre saloner for at komme hertil. Momo elsker haven bagefter.', who: 'Rikke & Momo', meta: 'Malteser, 2 år', img: 'galleri4' }
   ];
 
   /* ============================================================
@@ -1057,7 +1082,7 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   /* ============================================================
      4. KURV
      ============================================================ */
-  let cart = store.get('mh_cart', {});
+  let cart = store.get('kbh_cart', {});
   const productById = id => PRODUCTS.find(p => p.id === id);
 
   const cartLines = () => Object.keys(cart)
@@ -1070,7 +1095,7 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
     (method === 'afhent' || subtotal === 0 || subtotal >= FRAGT.gratisOver) ? 0 : FRAGT.pris;
 
   function saveCart() {
-    store.set('mh_cart', cart);
+    store.set('kbh_cart', cart);
     const badge = $('#cartCount');
     const n = cartCount();
     badge.textContent = n;
@@ -1136,7 +1161,7 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   }
 
   /* ============================================================
-     5. INDHOLD DER TEGNES AF JS (forside, om, shop)
+     5. INDHOLD DER TEGNES AF JS (forside, shop)
      ============================================================ */
   function productCard(p) {
     return '<article class="card card--hover product">' +
@@ -1156,25 +1181,25 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   }
 
   function renderStaticContent() {
-    /* Behandlinger på forsiden */
-    $('#serviceGrid').innerHTML = SERVICES.map(s =>
-      '<article class="card card--hover price-card reveal">' +
-        '<div class="price-card__top">' +
-          '<span class="card__icon"><svg class="ic"><use href="#' + s.icon + '"/></svg></span>' +
-          '<div><h3>' + esc(s.name) + '</h3>' +
-            '<span class="small muted">' + esc(s.dur) + '</span>' +
-            (s.badge ? ' <span class="tag">' + esc(s.badge) + '</span>' : '') +
-          '</div>' +
-        '</div>' +
-        '<p class="small">' + esc(s.desc) + '</p>' +
-        '<div class="price-list">' +
-          SIZES.map(z => '<div class="price-row"><span>' + esc(z.label) + '</span><span>' + kr(s.prices[z.id]) + '</span></div>').join('') +
-        '</div>' +
-        '<div class="card__foot"><a class="btn btn--ghost btn--sm btn--full" href="#/booking" data-service="' + s.id + '">Book ' + esc(s.name.toLowerCase()) + '</a></div>' +
-      '</article>').join('');
+    /* Modul B: hvad pakken indeholder */
+    $('#inklList').innerHTML = PAKKE.includes.map(i =>
+      '<li class="reveal">' +
+        '<span class="card__icon"><svg class="ic"><use href="#' + i.icon + '"/></svg></span>' +
+        '<span><strong>' + esc(i.title) + '</strong><br><span class="small muted">' + esc(i.text) + '</span></span>' +
+      '</li>').join('');
+    $('#prisTal').textContent = kr(PAKKE.price);
+    $('#prisMeta').innerHTML = esc(PAKKE.name) + ' · ' + esc(PAKKE.audience) + '<br>' + esc(PAKKE.dur) + ' fra dør til dør';
+
+    /* Modul C: sådan forløber et besøg */
+    $('#flowList').innerHTML = FORLOEB.map((f, i) =>
+      '<li class="reveal">' +
+        '<span class="flow__num">' + String(i + 1).padStart(2, '0') + '</span>' +
+        '<h3>' + esc(f.title) + '</h3>' +
+        '<p class="small">' + esc(f.text) + '</p>' +
+      '</li>').join('');
 
     /* Bestsellere på forsiden */
-    $('#shopTeaser').innerHTML = ['sh01', 'bo01', 'to01', 'go01'].map(id => productCard(productById(id))).join('');
+    $('#shopTeaser').innerHTML = ['sh01', 'bo01', 'to01', 'ga01'].map(id => productCard(productById(id))).join('');
 
     /* Anmeldelser */
     $('#reviewGrid').innerHTML = REVIEWS.map(r =>
@@ -1184,17 +1209,6 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
         '<div class="author">' +
           '<span class="avatar"><img data-img="' + r.img + '" alt="" loading="lazy"></span>' +
           '<span><strong class="small">' + esc(r.who) + '</strong><br><span class="small muted">' + esc(r.meta) + '</span></span>' +
-        '</div>' +
-      '</article>').join('');
-
-    /* Teamet på om-siden */
-    $('#teamGrid').innerHTML = TEAM.map(t =>
-      '<article class="card card--hover reveal" style="padding:0;overflow:hidden">' +
-        '<div class="media ar-3-4" style="border-radius:0;box-shadow:none"><img data-img="' + t.img + '" alt="' + esc(t.name) + '" loading="lazy" width="600" height="800"></div>' +
-        '<div style="padding:1.1rem 1.25rem 1.4rem">' +
-          '<h3>' + esc(t.name) + '</h3>' +
-          '<span class="small" style="color:var(--rose-dark);font-weight:600">' + esc(t.role) + '</span>' +
-          '<p class="small" style="margin-top:.5rem">' + esc(t.bio) + '</p>' +
         '</div>' +
       '</article>').join('');
 
@@ -1216,16 +1230,29 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   }
 
   /* ============================================================
-     6. BOOKING
+     6. BOOKING – tre trin: dato/tid, hunden, dine oplysninger
      ============================================================ */
-  const STEP_LABELS = ['Behandling', 'Størrelse', 'Tidspunkt', 'Dine oplysninger'];
+  const STEP_LABELS = ['Dato og tid', 'Din hund', 'Dine oplysninger'];
   const DOW = ['man', 'tir', 'ons', 'tor', 'fre', 'lør', 'søn'];
+
+  /* Én hund ad gangen, så der er få lange tider pr. dag */
   const OPEN_SLOTS = {
-    hverdag: ['09:00', '10:00', '11:00', '13:00', '14:00', '15:00', '16:00'],
-    lordag:  ['09:00', '10:00', '11:00', '12:00']
+    hverdag: ['08:30', '12:00', '15:30'],
+    lordag:  ['09:00', '12:30']
   };
 
-  const booking = { step: 1, service: null, size: null, date: null, time: null, month: 0, ref: null };
+  const VAEGT = [
+    { id: 'under5', label: 'Under 5 kg' },
+    { id: '5-10',   label: '5–10 kg' },
+    { id: 'over10', label: 'Over 10 kg' }
+  ];
+  const PELS = [
+    { id: 'fin',   label: 'Velplejet – børstes jævnligt' },
+    { id: 'lidt',  label: 'Lidt filtret enkelte steder' },
+    { id: 'meget', label: 'Meget filtret / længe siden sidst' }
+  ];
+
+  const booking = { step: 1, date: null, time: null, month: 0, ref: null, hund: {}, form: {} };
 
   const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   const today = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; };
@@ -1245,16 +1272,15 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
     return dow === 5 ? OPEN_SLOTS.lordag : OPEN_SLOTS.hverdag;
   }
 
-  const bookingPrice = () => (booking.service && booking.size) ? booking.service.prices[booking.size.id] : 0;
-
   function renderSteps() {
     $('#steps').innerHTML = STEP_LABELS.map((label, i) => {
       const n = i + 1;
       const state = booking.step > n ? 'done' : (booking.step === n ? 'active' : '');
       return '<div class="step" data-state="' + state + '"><span class="step__bar"></span><span class="step__label">' + label + '</span></div>';
     }).join('');
-    $('#steps').hidden = booking.step > 4;
-    $('#bookingLead').hidden = booking.step > 4;
+    const done = booking.step > STEP_LABELS.length;
+    $('#steps').hidden = done;
+    $('#bookingLead').hidden = done;
   }
 
   function calendar() {
@@ -1285,11 +1311,11 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   }
 
   function slotPicker() {
-    if (!booking.date) return '<p class="small muted" style="margin-top:1rem">Vælg først en dato.</p>';
+    if (!booking.date) return '<p class="small muted" style="margin-top:1rem">Vælg først en dato i kalenderen.</p>';
     const date = new Date(booking.date + 'T00:00:00');
-    const slots = slotsFor(date);
     return '<h3 style="margin-top:1.6rem">Ledige tider ' + longDate(date) + '</h3>' +
-      '<div class="slots">' + slots.map(t => {
+      '<p class="small muted">Hver tid er sat af til én hund, så der er god plads til pauser.</p>' +
+      '<div class="slots">' + slotsFor(date).map(t => {
         const taken = isTaken(booking.date, t);
         return '<button class="slot" data-action="pick-time" data-time="' + t + '"' + (taken ? ' disabled' : '') +
           ' aria-pressed="' + (booking.time === t) + '">' + t + '</button>';
@@ -1297,19 +1323,26 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
   }
 
   function summaryBox() {
-    if (!booking.service) return '';
     return '<div class="summary">' +
-      '<div class="summary__row"><span>Behandling</span><span>' + esc(booking.service.name) + '</span></div>' +
-      (booking.size ? '<div class="summary__row"><span>Størrelse</span><span>' + esc(booking.size.label) + '</span></div>' : '') +
+      '<div class="summary__row"><span>Behandling</span><span>' + esc(PAKKE.name) + ' (' + esc(PAKKE.audience.toLowerCase()) + ')</span></div>' +
       (booking.date ? '<div class="summary__row"><span>Dato</span><span>' + longDate(new Date(booking.date + 'T00:00:00')) + '</span></div>' : '') +
-      (booking.time ? '<div class="summary__row"><span>Tid</span><span>kl. ' + booking.time + ' (' + esc(booking.service.dur) + ')</span></div>' : '') +
-      '<div class="summary__row summary__row--total"><span>Pris</span><span>' + kr(bookingPrice()) + '</span></div>' +
+      (booking.time ? '<div class="summary__row"><span>Tid</span><span>kl. ' + booking.time + ' · ' + esc(PAKKE.dur) + '</span></div>' : '') +
+      (booking.hund.hund ? '<div class="summary__row"><span>Hund</span><span>' + esc(booking.hund.hund) + (booking.hund.race ? ' · ' + esc(booking.hund.race) : '') + '</span></div>' : '') +
+      '<div class="summary__row summary__row--total"><span>Pris</span><span>' + kr(PAKKE.price) + '</span></div>' +
     '</div>';
   }
 
-  function backBtn(step) {
-    return '<button class="btn btn--ghost" data-action="step" data-step="' + step + '"><svg class="ic ic--sm"><use href="#i-left"/></svg> Tilbage</button>';
-  }
+  const backBtn = step =>
+    '<button class="btn btn--ghost" data-action="step" data-step="' + step + '"><svg class="ic ic--sm"><use href="#i-left"/></svg> Tilbage</button>';
+
+  const select = (name, label, options, hint) =>
+    '<div class="field" style="grid-column:1/-1">' +
+      '<label for="b_' + name + '">' + label + '</label>' +
+      '<select id="b_' + name + '" name="' + name + '"' + (name === 'vaegt' ? ' data-action="vaegt"' : '') + '>' +
+        options.map(o => '<option value="' + o.id + '">' + esc(o.label) + '</option>').join('') +
+      '</select>' +
+      (hint ? '<span class="hint">' + hint + '</span>' : '') +
+    '</div>';
 
   function renderBooking() {
     renderSteps();
@@ -1318,65 +1351,68 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
 
     if (booking.step === 1) {
       title.textContent = 'Book en tid';
-      body.innerHTML = '<h2 style="font-size:1.35rem;margin-bottom:1rem">1. Hvad skal der ske?</h2>' +
-        '<div class="grid" style="gap:.7rem">' + SERVICES.map(s =>
-          '<button class="opt" data-action="pick-service" data-id="' + s.id + '" aria-pressed="' + (booking.service && booking.service.id === s.id) + '">' +
-            '<span class="card__icon"><svg class="ic"><use href="#' + s.icon + '"/></svg></span>' +
-            '<span class="opt__body"><span class="opt__title">' + esc(s.name) + '</span><span class="opt__meta">' + esc(s.desc) + ' · ' + esc(s.dur) + '</span></span>' +
-            '<span class="opt__price">fra ' + kr(s.prices.lille) + '</span>' +
-          '</button>').join('') + '</div>';
-    }
-
-    else if (booking.step === 2) {
-      body.innerHTML = '<h2 style="font-size:1.35rem;margin-bottom:1rem">2. Hvor stor er din hund?</h2>' +
-        '<div class="grid" style="gap:.7rem">' + SIZES.map(z =>
-          '<button class="opt" data-action="pick-size" data-id="' + z.id + '" aria-pressed="' + (booking.size && booking.size.id === z.id) + '">' +
-            '<span class="card__icon"><svg class="ic"><use href="#i-paw"/></svg></span>' +
-            '<span class="opt__body"><span class="opt__title">' + esc(z.label) + '</span><span class="opt__meta">' + esc(z.meta) + '</span></span>' +
-            '<span class="opt__price">' + kr(booking.service.prices[z.id]) + '</span>' +
-          '</button>').join('') + '</div>' +
-        '<div class="btn-row" style="margin-top:1.5rem">' + backBtn(1) + '</div>';
-    }
-
-    else if (booking.step === 3) {
-      body.innerHTML = '<h2 style="font-size:1.35rem;margin-bottom:1rem">3. Vælg dag og tid</h2>' +
+      body.innerHTML =
+        '<div class="pakke-note">' +
+          '<span class="card__icon"><svg class="ic"><use href="#i-scissors"/></svg></span>' +
+          '<div><strong>' + esc(PAKKE.name) + ' · ' + esc(PAKKE.audience.toLowerCase()) + '</strong>' +
+          '<span class="small muted"> – bad, klip, udredning og hygiejnetrim. ' + esc(PAKKE.dur) + '.</span></div>' +
+          '<span class="opt__price">' + kr(PAKKE.price) + '</span>' +
+        '</div>' +
+        '<h2 style="font-size:1.35rem;margin:1.6rem 0 1rem">1. Vælg dag og tid</h2>' +
         calendar() + slotPicker() +
-        '<div class="btn-row" style="margin-top:1.6rem">' + backBtn(2) +
-          '<button class="btn btn--primary" data-action="step" data-step="4"' + (booking.time ? '' : ' disabled') + '>Fortsæt <svg class="ic ic--sm"><use href="#i-arrow"/></svg></button>' +
+        '<div class="btn-row" style="margin-top:1.6rem">' +
+          '<button class="btn btn--primary" data-action="step" data-step="2"' + (booking.time ? '' : ' disabled') + '>Fortsæt <svg class="ic ic--sm"><use href="#i-arrow"/></svg></button>' +
         '</div>';
     }
 
-    else if (booking.step === 4) {
-      body.innerHTML = '<h2 style="font-size:1.35rem;margin-bottom:1rem">4. Dine oplysninger</h2>' +
+    else if (booking.step === 2) {
+      body.innerHTML = '<h2 style="font-size:1.35rem;margin-bottom:1rem">2. Fortæl om din hund</h2>' +
+        '<form id="hundForm" class="grid g-2" novalidate>' +
+          field('b_', 'hund', 'Hundens navn', 'text', 'Vega', true) +
+          field('b_', 'race', 'Race', 'text', 'Shih tzu', true) +
+          select('vaegt', 'Cirka vægt', VAEGT, 'Vi er specialiseret i små racer op til omkring 10 kg.') +
+          '<p class="note" id="vaegtNote" hidden>Vejer din hund over 10 kg, så ring eller skriv, inden du booker – så finder vi ud af, om vi kan tage jer.</p>' +
+          select('pels', 'Pelsens stand', PELS, 'Er pelsen meget filtret, aftaler vi altid tid og pris med dig først.') +
+          '<div class="field" style="grid-column:1/-1">' +
+            '<label for="b_noter">Ønsker til klippet</label>' +
+            '<textarea id="b_noter" name="noter" placeholder="Fx: kort på kroppen, længere ben, rund i ansigtet. Skriv gerne om skader eller angst."></textarea>' +
+          '</div>' +
+          '<div style="grid-column:1/-1" class="btn-row">' + backBtn(1) +
+            '<button class="btn btn--primary" data-action="next-hund" type="button">Fortsæt <svg class="ic ic--sm"><use href="#i-arrow"/></svg></button>' +
+          '</div>' +
+        '</form>';
+      restore('#hundForm', booking.hund);
+    }
+
+    else if (booking.step === 3) {
+      body.innerHTML = '<h2 style="font-size:1.35rem;margin-bottom:1rem">3. Dine oplysninger</h2>' +
         summaryBox() +
         '<form id="bookingForm" class="grid g-2" style="margin-top:1.4rem" novalidate>' +
-          field('b_', 'navn', 'Dit navn', 'text', 'Anna Andersen', true) +
-          field('b_', 'tlf', 'Telefon', 'tel', '12 34 56 78', true) +
-          field('b_', 'mail', 'E-mail', 'email', 'anna@eksempel.dk', true) +
-          field('b_', 'hund', 'Hundens navn', 'text', 'Bella', true) +
-          '<div class="field" style="grid-column:1/-1">' +
-            '<label for="b_race">Race</label><input id="b_race" name="race" type="text" placeholder="Fx cocker spaniel"></div>' +
-          '<div class="field" style="grid-column:1/-1">' +
-            '<label for="b_noter">Noget vi skal vide?</label>' +
-            '<textarea id="b_noter" name="noter" placeholder="Fx: bliver nervøs ved føntørrer, filtret bag ørerne …"></textarea>' +
-            '<span class="hint">Skriv gerne om skader, angst eller ønsker til klipningen.</span></div>' +
-          '<div style="grid-column:1/-1" class="btn-row">' + backBtn(3) +
+          field('k_', 'navn', 'Dit navn', 'text', 'Anna Andersen', true) +
+          field('k_', 'tlf', 'Telefon', 'tel', '12 34 56 78', true) +
+          '<div class="field" style="grid-column:1/-1"><label for="k_mail">E-mail</label>' +
+            '<input id="k_mail" name="mail" type="email" inputmode="email" autocomplete="email" placeholder="anna@eksempel.dk" required>' +
+            '<span class="hint">Vi sender bekræftelse og salonens præcise adresse hertil.</span></div>' +
+          '<div style="grid-column:1/-1" class="btn-row">' + backBtn(2) +
             '<button class="btn btn--primary" type="submit">Bekræft booking <svg class="ic ic--sm"><use href="#i-check"/></svg></button>' +
           '</div>' +
         '</form>' +
         '<p class="small muted" style="margin-top:1rem">Dette er en demo. Bookingen gemmes kun i din egen browser, og du får en færdig besked, du kan sende til salonen.</p>';
+      restore('#bookingForm', booking.form);
     }
 
-    else if (booking.step === 5) {
+    else {
       title.textContent = 'Tak for din booking';
       const d = new Date(booking.date + 'T00:00:00');
-      const besked = 'Booking ' + booking.ref + ' hos ' + SALON.name + ': ' + booking.service.name +
-        ' (' + booking.size.label.toLowerCase() + ') ' + longDate(d) + ' kl. ' + booking.time +
-        '. ' + booking.form.hund + ' / ' + booking.form.navn + ', tlf. ' + booking.form.tlf + '. Pris ' + kr(bookingPrice()) + '.';
+      const besked = 'Booking ' + booking.ref + ' hos ' + SALON.name + ': ' + PAKKE.name +
+        ' ' + longDate(d) + ' kl. ' + booking.time + '. ' +
+        booking.hund.hund + ' (' + (booking.hund.race || 'blandet') + ', ' + labelOf(VAEGT, booking.hund.vaegt) + ', ' + labelOf(PELS, booking.hund.pels).toLowerCase() + '). ' +
+        booking.form.navn + ', tlf. ' + booking.form.tlf + '. Pris ' + kr(PAKKE.price) + '.' +
+        (booking.hund.noter ? ' Ønsker: ' + booking.hund.noter : '');
       body.innerHTML = '<div class="done">' +
           '<span class="done__mark"><svg class="ic ic--lg"><use href="#i-check"/></svg></span>' +
-          '<h2>Vi ses, ' + esc(booking.form.hund) + '!</h2>' +
-          '<p class="lead">Din tid er noteret. Booking-nr. <strong>' + booking.ref + '</strong> – vi sender en påmindelse dagen før.</p>' +
+          '<h2>Vi ses, ' + esc(booking.hund.hund) + '!</h2>' +
+          '<p class="lead">Tiden er noteret. Booking-nr. <strong>' + booking.ref + '</strong> – du får salonens adresse og en påmindelse dagen før.</p>' +
           '<div style="width:100%;text-align:left">' + summaryBox() + '</div>' +
           '<div class="btn-row" style="justify-content:center">' +
             '<a class="btn btn--primary" href="mailto:' + SALON.mail + '?subject=' + encodeURIComponent('Booking ' + booking.ref) + '&body=' + encodeURIComponent(besked) + '"><svg class="ic ic--sm"><use href="#i-mail"/></svg> Send bekræftelse på mail</a>' +
@@ -1388,6 +1424,8 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
     hydrateImages(body);
   }
 
+  const labelOf = (list, id) => (list.find(o => o.id === id) || list[0]).label;
+
   function field(prefix, name, label, type, placeholder, required) {
     const id = prefix + name;
     return '<div class="field">' +
@@ -1398,25 +1436,51 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
     '</div>';
   }
 
-  function submitBooking(form) {
+  /* Læser en formular ind i et objekt / skriver den ud igen, når man går tilbage */
+  function collect(sel) {
     const data = {};
-    new FormData(form).forEach((v, k) => { data[k] = String(v).trim(); });
-    const missing = ['navn', 'tlf', 'mail', 'hund'].filter(k => !data[k]);
+    new FormData($(sel)).forEach((v, k) => { data[k] = String(v).trim(); });
+    return data;
+  }
+  function restore(sel, data) {
+    Object.keys(data).forEach(k => {
+      const el = $('[name="' + k + '"]', $(sel));
+      if (el) el.value = data[k];
+    });
+    const vaegt = $('[name="vaegt"]', $(sel));
+    if (vaegt && $('#vaegtNote')) $('#vaegtNote').hidden = vaegt.value !== 'over10';
+  }
+
+  function nextFromHund() {
+    const data = collect('#hundForm');
+    if (!data.hund || !data.race) {
+      toast('Skriv hundens navn og race');
+      $('[name="' + (data.hund ? 'race' : 'hund') + '"]', $('#hundForm')).focus();
+      return;
+    }
+    booking.hund = data;
+    booking.step = 3;
+    renderBooking();
+  }
+
+  function submitBooking(form) {
+    const data = collect('#' + form.id);
+    const missing = ['navn', 'tlf', 'mail'].filter(k => !data[k]);
     if (missing.length || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(data.mail)) {
-      toast('Udfyld venligst navn, telefon, e-mail og hundens navn');
+      toast('Udfyld venligst navn, telefon og e-mail');
       const first = form.querySelector('[name="' + (missing[0] || 'mail') + '"]');
       if (first) first.focus();
       return;
     }
     booking.form = data;
-    booking.ref = 'MH-' + String(Date.now()).slice(-6);
-    const saved = store.get('mh_bookings', []);
+    booking.ref = 'CH-' + String(Date.now()).slice(-6);
+    const saved = store.get('kbh_bookings', []);
     saved.push({
-      ref: booking.ref, service: booking.service.name, size: booking.size.label,
-      date: booking.date, time: booking.time, price: bookingPrice(), kunde: data
+      ref: booking.ref, pakke: PAKKE.name, pris: PAKKE.price,
+      date: booking.date, time: booking.time, hund: booking.hund, kunde: data
     });
-    store.set('mh_bookings', saved);
-    booking.step = 5;
+    store.set('kbh_bookings', saved);
+    booking.step = 4;
     renderBooking();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -1480,8 +1544,8 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
             '</select></div>' +
           (checkout.method === 'lever'
             ? '<div class="field" style="grid-column:1/-1"><label for="k_adresse">Adresse</label>' +
-              '<input id="k_adresse" name="adresse" type="text" autocomplete="street-address" placeholder="Blomstervænget 12, 8000 Aarhus C" required></div>'
-            : '<p class="small muted" style="grid-column:1/-1">Hentes på ' + SALON.address + ' inden for åbningstiden.</p>') +
+              '<input id="k_adresse" name="adresse" type="text" autocomplete="street-address" placeholder="Torvegade 1, 1400 København K" required></div>'
+            : '<p class="small muted" style="grid-column:1/-1">Hentes på ' + SALON.area + ' inden for åbningstiden. Du får den præcise adresse på mail.</p>') +
           '<div style="grid-column:1/-1" class="btn-row">' +
             '<button class="btn btn--primary btn--full" type="submit">Betal ' + kr(sub + frg) + '</button>' +
           '</div>' +
@@ -1511,13 +1575,13 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
     const sub = cartSubtotal();
     const frg = shipping(sub, checkout.method);
     checkout.order = {
-      ref: 'MH-' + String(Date.now()).slice(-6),
+      ref: 'CH-' + String(Date.now()).slice(-6),
       lines: cartLines().map(l => ({ name: l.product.name, qty: l.qty, sum: l.product.price * l.qty })),
       fragt: frg, total: sub + frg, method: checkout.method, kunde: data
     };
-    const orders = store.get('mh_orders', []);
+    const orders = store.get('kbh_orders', []);
     orders.push(checkout.order);
-    store.set('mh_orders', orders);
+    store.set('kbh_orders', orders);
     cart = {};
     saveCart();
     renderCheckout();
@@ -1529,11 +1593,11 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
      ============================================================ */
   const PAGES = ['/', '/om', '/shop', '/booking', '/kasse'];
   const TITLES = {
-    '/': 'Misses Hundesalon – hundefrisør i Aarhus',
-    '/om': 'Om os – Misses Hundesalon',
-    '/shop': 'Webshop – Misses Hundesalon',
-    '/booking': 'Book tid – Misses Hundesalon',
-    '/kasse': 'Kasse – Misses Hundesalon'
+    '/': 'Christianshavns Hundeklip – hundeklip til små hunde',
+    '/om': 'Om os – Christianshavns Hundeklip',
+    '/shop': 'Webshop – Christianshavns Hundeklip',
+    '/booking': 'Book tid – Christianshavns Hundeklip',
+    '/kasse': 'Kasse – Christianshavns Hundeklip'
   };
 
   function route() {
@@ -1582,12 +1646,6 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
       return;
     }
 
-    const serviceLink = e.target.closest('a[data-service]');
-    if (serviceLink) {
-      booking.service = SERVICES.find(s => s.id === serviceLink.dataset.service);
-      booking.step = 2;
-    }
-
     const btn = e.target.closest('[data-action]');
     if (!btn) return;
     const a = btn.dataset.action;
@@ -1601,26 +1659,22 @@ details p{padding-bottom:1.05rem;font-size:.94rem}
       renderProducts(btn.dataset.cat);
     }
 
-    if (a === 'pick-service') {
-      booking.service = SERVICES.find(s => s.id === btn.dataset.id);
-      booking.step = 2; renderBooking();
-    }
-    if (a === 'pick-size') {
-      booking.size = SIZES.find(z => z.id === btn.dataset.id);
-      booking.step = 3; renderBooking();
-    }
+    if (a === 'next-hund')  { nextFromHund(); }
     if (a === 'pick-date') { booking.date = btn.dataset.date; booking.time = null; renderBooking(); }
     if (a === 'pick-time') { booking.time = btn.dataset.time; renderBooking(); }
     if (a === 'month')     { booking.month += Number(btn.dataset.delta); renderBooking(); }
     if (a === 'step')      { booking.step = Number(btn.dataset.step); renderBooking(); }
     if (a === 'reset-booking') {
-      booking.step = 1; booking.service = null; booking.size = null;
-      booking.date = null; booking.time = null; booking.month = 0;
+      booking.step = 1; booking.date = null; booking.time = null;
+      booking.month = 0; booking.hund = {}; booking.form = {};
       renderBooking();
     }
   });
 
   document.addEventListener('change', function (e) {
+    if (e.target.dataset.action === 'vaegt' && $('#vaegtNote')) {
+      $('#vaegtNote').hidden = e.target.value !== 'over10';
+    }
     if (e.target.dataset.action === 'method') {
       checkout.method = e.target.value;
       renderCheckout();
