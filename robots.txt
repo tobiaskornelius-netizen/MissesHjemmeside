@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Siden er en demo og skal ikke indekseres.
+# Crawl er bevidst tilladt, så søgemaskiner kan læse
+# <meta name="robots" content="noindex"> i index.html — en fuld
+# Disallow ville skjule taggen og samtidig ødelægge link-previews
+# i beskedapps.

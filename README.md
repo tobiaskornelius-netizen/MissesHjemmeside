@@ -1,5 +1,19 @@
 # Christianshavns Hundeklip – website & webshop (POC)
 
+## Live link
+
+**https://tobiaskornelius-netizen.github.io/MissesHjemmeside/**
+
+Linket kan deles frit – modtageren åbner det bare i browseren på telefon eller
+computer. Ingen download, ingen login. Siden hostes gratis på GitHub Pages fra
+branchen `main`, så **hvert push til `main` opdaterer den live side** inden for
+et minut eller to.
+
+Siden er sat til `noindex`, så den ikke dukker op i Google-søgninger – den er
+kun tilgængelig for dem, du sender linket til. Fjern
+`<meta name="robots" content="noindex, nofollow">` i `index.html`, når siden
+skal kunne findes af kunder (ret placeholder-kontaktinfoen nedenfor først).
+
 Website til en hjemmesalon for små hunde på Christianshavn: forside, om-side,
 webshop med kurv og kasse samt et bookingsystem i tre trin. Hele sitet er
 **én HTML-fil**, så det kan åbnes direkte på en iPhone – også uden server.
@@ -7,6 +21,8 @@ webshop med kurv og kasse samt et bookingsystem i tre trin. Hele sitet er
 ```
 index.html          ← hele sitet (HTML + CSS + JS + ikoner)
 site.webmanifest    ← app-navn og ikoner, hvis siden lægges på hjemmeskærmen
+robots.txt          ← tillader crawl, men siden er noindex (se ovenfor)
+.nojekyll           ← siger til GitHub Pages at den ikke skal køre Jekyll
 assets/
   logo.svg              logo til print, mail og sociale medier
   apple-touch-icon.png  ikon på iPhone-hjemmeskærmen (180×180)
